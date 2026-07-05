@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Click",
+  "description": "Immersive 3D creative agency website for premium cafe marketing, branding, and digital campaigns, inspired by Dogstudio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
